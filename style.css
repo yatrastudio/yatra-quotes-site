@@ -14,3 +14,13 @@ nav{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1rem}
 nav a{min-height:44px;display:inline-flex;align-items:center}
 hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}
 footer{color:var(--muted);font-size:.9rem}
+:root{--card:#FFFCF6}
+@media (prefers-color-scheme:dark){:root{--card:#292D27}}
+header.top{margin-bottom:2rem}
+header:not(.top){margin-bottom:2.5rem}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 .5rem}
+.lede{font-size:1.2rem;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.3rem;margin:0 0 1rem}
+.card h3{font-size:1.05rem;margin:0 0 .35rem;font-weight:600}
+.card p{margin:0;color:var(--muted)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
